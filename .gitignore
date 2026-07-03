@@ -1,0 +1,8 @@
+node_modules/
+.next/
+data/
+.env.local
+npm-debug.log*
+
+# 含真实凭据/会话 token，不提交
+抓包.txt
